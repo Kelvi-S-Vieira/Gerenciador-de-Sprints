@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerenciador de Sprints</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Gerenciador de Sprints</h1>
+  </header>
+
+  <main>
+    <form id="sprintForm">
+      <input type="text" id="nomeSprint" placeholder="Nome da Sprint" required>
+      <input type="date" id="dataInicio" required>
+      <input type="date" id="dataFim" required>
+      <input type="text" id="impacto" placeholder="Impacto Projeto" required>
+      <input type="text" id="evolução" placeholder="Evolução do projeto" required>
+      <select id="status">
+        <option value="Em andamento">Em andamento</option>
+        <option value="Concluído">Concluído</option>
+        <option value="Pendente">Pendente</option>
+      </select>
+      <button type="submit">Adicionar Sprint</button>
+    </form>
+
+    <div class="filtros">
+      <label for="filterStatus">Filtrar por status:</label>
+      <select id="filterStatus">
+        <option value="">Todos</option>
+        <option value="Em andamento">Em andamento</option>
+        <option value="Concluído">Concluído</option>
+        <option value="Pendente">Pendente</option>
+      </select>
+    </div>
+
+    <div id="sprintList"></div>
+    <button id="exportBtn">Exportar para CSV</button>
+  </main>
+
+  <footer>
+    <p>Projeto Sprint Manager &copy; 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
